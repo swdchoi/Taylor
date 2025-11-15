@@ -1,0 +1,124 @@
+ 
+ <style>
+    /* Custom colors */
+    :root {
+      --main-dark-blue: #0b1d51;
+      --main-yellow: #FFD700;
+      --main-white: #ffffff;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--main-dark-blue);
+      color: var(--main-white);
+    }
+
+    .hero {
+      padding: 100px 20px;
+      text-align: center;
+      background: var(--main-dark-blue);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      color: var(--main-yellow);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .btn-cta {
+      background-color: var(--main-yellow);
+      color: var(--main-dark-blue);
+      font-weight: bold;
+      padding: 10px 30px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-cta:hover {
+      background-color: #e6c200;
+      color: var(--main-dark-blue);
+      text-decoration: none;
+    }
+
+    .how-it-works {
+      padding: 60px 20px;
+      background-color: var(--main-white);
+      color: var(--main-dark-blue);
+      text-align: center;
+    }
+
+    .how-it-works h2 {
+      margin-bottom: 40px;
+      font-weight: bold;
+    }
+
+    .step {
+      margin-bottom: 30px;
+    }
+
+    .step-number {
+      font-size: 2rem;
+      font-weight: bold;
+      color: var(--main-yellow);
+    }
+
+    .step-title {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .step-desc {
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+
+    footer {
+      background-color: var(--main-dark-blue);
+      padding: 20px;
+      text-align: center;
+      color: var(--main-white);
+    }
+  </style>
+  
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>TAYLOR</h1>
+    <h2 class="mb-4">Get news about your portfolio companies!</h2>
+    <p>Stay up to date with the latest news, analysis, and adjustments for your investments.</p>
+    <a href="#how-it-works" class="btn btn-cta">Learn How</a>
+  </section>
+
+  <!-- How it Works Section -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="row">
+        <div class="col-md-4 step">
+          <div class="step-number">1</div>
+          <div class="step-title">Build Portfolio</div>
+          <div class="step-desc">Add your companies to TAYLOR and start tracking them instantly.</div>
+        </div>
+        <div class="col-md-4 step">
+          <div class="step-number">2</div>
+          <div class="step-title">Get News</div>
+          <div class="step-desc">We scrape Google, Crunchbase, TechCrunch, and more for the most updated news.</div>
+        </div>
+        <div class="col-md-4 step">
+          <div class="step-number">3</div>
+          <div class="step-title">Receive Analysis</div>
+          <div class="step-desc">Get insights, adjustments, and recommendations for your portfolio companies.</div>
+        </div>
+      </div>
+      <a href="#" class="btn btn-cta mt-4">Start Tracking</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 TAYLOR. All rights reserved.
+  </footer>

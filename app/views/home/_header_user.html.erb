@@ -1,0 +1,23 @@
+<nav class="navbar navbar-expand-lg" style="background-color: #0b1d51;">
+  <div class="container py-3">
+    <%= link_to "TAYLOR 🧐", root_path, class: "navbar-brand text-warning fw-bold fs-4" %>
+
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <%= link_to "Portfolios", portfolios_path, class: "text-warning fw-bold nav-link fs-5" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Quick Analysis", find_path, class: "text-warning fw-bold nav-link fs-5" %>
+        </li>
+        <li class="nav-item">
+          <%= button_to "Log Out", destroy_user_session_path, method: :delete, class: "btn btn-outline-warning fw-bold ms-3" %>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

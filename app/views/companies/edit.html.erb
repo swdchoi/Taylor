@@ -1,0 +1,16 @@
+<% content_for :title, "Editing Company" %>
+
+<div class="container my-5">
+  <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+    <div class="card-body">
+      <h2 class="card-title mb-4" style="color: #0b1d51;">Editing <%= @company.name %> in <%= @portfolio.name %></h2>
+
+      <%= render "form", portfolio: @portfolio, company: @company %>
+
+      <div class="mt-4 d-flex flex-wrap gap-2">
+        <%= link_to "Show this Company", portfolio_company_path(@portfolio, @company), class: "btn btn-primary btn-sm" %>
+        <%= link_to "Back to Portfolio", portfolio_path(@portfolio), class: "btn btn-outline-secondary btn-sm" %>
+      </div>
+    </div>
+  </div>
+</div>

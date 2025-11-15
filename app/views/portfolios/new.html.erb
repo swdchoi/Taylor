@@ -1,0 +1,15 @@
+<% content_for :title, "New Portfolio" %>
+
+<div class="container my-5">
+  <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+    <div class="card-body">
+      <h2 class="card-title mb-4" style="color: #0b1d51;">Create New Portfolio</h2>
+
+      <%= render "form", portfolio: @portfolio %>
+
+      <div class="mt-4">
+        <%= link_to "Back to Portfolios", portfolios_path, class: "btn btn-outline-secondary" %>
+      </div>
+    </div>
+  </div>
+</div>

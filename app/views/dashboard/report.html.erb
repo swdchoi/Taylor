@@ -1,0 +1,83 @@
+<div class="container my-5">
+  <!-- Report Header -->
+  <div class="text-center mb-4">
+    <h1 style="color: #0b1d51; font-weight: bold;">Company News Report for <%= @company%></h1>
+    <p class="lead text-muted">Latest news and updates of the last 30 days...</p>
+  </div>
+  <% if @news.present? %>
+  <h1>Report</h1>
+  <!-- Accordion Report -->
+
+  <%= simple_format(@gemini_response) %>
+
+  <div class="accordion" id="newsAccordion">
+    <% @news.each_with_index do |(category, articles), index| %>
+      <% if articles.any? %>
+        <div class="accordion-item mb-3 shadow-sm">
+          <h2 class="accordion-header" id="heading-<%= index %>">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-<%= index %>" aria-expanded="false" aria-controls="collapse-<%= index %>" style="background-color: #f8f9fa; color: #0b1d51; font-weight: 600;">
+              <%= category.to_s.titleize %> News (<%= articles.size %>)
+            </button>
+          </h2>
+          <div id="collapse-<%= index %>" class="accordion-collapse collapse" aria-labelledby="heading-<%= index %>" data-bs-parent="#newsAccordion">
+            <div class="accordion-body">
+              <div class="list-group">
+                <% articles.each do |article| %>
+                  <div class="list-group-item list-group-item-action mb-2 p-3 rounded" style="background-color: #ffffff; border-left: 4px solid #FFD700;">
+                    <div class="d-flex justify-content-between align-items-start flex-wrap">
+                      <div class="mb-2">
+                        <h5 style="color: #0b1d51;"><%= article[:title] %></h5>
+                        <small class="text-muted">
+                          Published: <%= article[:published].present? ? article[:published] : "Unknown date" %>
+                        </small>
+                      </div>
+                      <% if article[:url].present? %>
+                        <a href="<%= article[:url] %>" target="_blank" class="btn btn-warning btn-sm mt-2">Read</a>
+                      <% end %>
+                    </div>
+                  </div>
+                <% end %>
+              </div>
+            </div>
+          </div>
+        </div>
+      <% end %>
+    <% end %>
+  </div>
+  <% end %>
+
+  <!--<% if @blogs.present? %>
+  <h1>Tech Crunch</h1>
+
+  <div class="accordion" id="articlesAccordion">
+  <div class="accordion-item rounded" style="border-left: 4px solid #FFD700;">
+    <h2 class="accordion-header" id="headingTechCrunch">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTechCrunch" aria-expanded="false" aria-controls="collapseTechCrunch" style="background-color: #ffffff; color: #0b1d51;">
+        General News (<%= @blogs.size %>)
+      </button>
+    </h2>
+
+    <div id="collapseTechCrunch" class="accordion-collapse collapse" aria-labelledby="headingTechCrunch" data-bs-parent="#articlesAccordion">
+      <div class="accordion-body">
+        <% @blogs.each do |article| %>
+          <div class="list-group-item list-group-item-action mb-2 p-3 rounded" style="background-color: #ffffff; border-left: 4px solid #FFD700;">
+            <div class="d-flex justify-content-between align-items-start flex-wrap">
+              <div class="mb-2">
+                <h5 style="color: #0b1d51;"><%= article[:title] %></h5>
+                <small class="text-muted">
+                  Published: <%= article[:published].present? ? article[:published] : "Unknown date" %>
+                </small>
+              </div>
+              <% if article[:url].present? %>
+                <a href="<%= article[:url] %>" target="_blank" class="btn btn-warning btn-sm mt-2">Read</a>
+              <% end %>
+            </div>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</div>
+<% end %>-->
+</div>
+

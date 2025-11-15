@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @company %>
+
+<div>
+  <%= link_to "Edit this company", edit_portfolio_ompany_path(@portfolio, @company) %> |
+  <%= link_to "Back to companies", portfolio_path(@portfolio) %>
+
+  <%= button_to "Destroy this company", portfolio_company_path(@portfolio, @company), method: :delete %>
+</div>
